@@ -1,0 +1,973 @@
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# AI/ML Models
+*.pkl
+*.joblib
+*.h5
+*.model
+models/
+
+# API Keys and Secrets
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Alembic
+alembic/versions/*.py
+!alembic/versions/__init__.py
+
+# FastAPI
+.pytest_cache/
+
+# Frontend specific
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/node_modules/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Backend specific
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+backend/alembic/versions/*.py
+!backend/alembic/versions/__init__.py
+
+# Shared
+shared/node_modules/
+shared/dist/
+shared/build/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Monitoring
+prometheus_data/
+grafana_data/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Test files
+test-results/
+coverage/
+
+# Documentation build
+docs/_build/
+docs/build/
+
+# Local development
+local/
+dev/
+development/
+
+# Production
+prod/
+production/
+
+# Staging
+staging/
+
+# Cache
+.cache/
+cache/
+
+# AI/ML specific
+*.onnx
+*.tflite
+*.pb
+embeddings/
+vectors/
+chroma_db/
+
+# Resume and document storage
+uploads/
+documents/
+resumes/
+*.pdf
+*.doc
+*.docx
+*.txt
+
+# Calendar integration tokens
+calendar_tokens/
+google_tokens/
+outlook_tokens/
+
+# Meeting recordings
+recordings/
+meetings/
+
+# Analytics data
+analytics/
+metrics/
+*.csv
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!tailwind.config.*
+!postcss.config.*
+
+# Security
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+
+# Performance monitoring
+*.prof
+*.trace
+
+# Error tracking
+sentry/
+errors/
+
+# Feature flags
+flags/
+feature_flags/
+
+# A/B testing
+experiments/
+ab_tests/
+
+# User uploads
+user_uploads/
+candidate_uploads/
+employer_uploads/
+
+# Generated files
+generated/
+auto_generated/
+
+# Configuration overrides
+config.local.*
+settings.local.*
+
+# Development tools
+.eslintcache
+.stylelintcache
+
+# Storybook
+storybook-static/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# AI Platform specific
+ai_models/
+training_data/
+model_checkpoints/
+*.weights
+*.bin
+*.safetensors
+
+# LangChain specific
+.langchain/
+langchain_cache/
+
+# Vector databases
+*.faiss
+*.index
+vector_db/
+
+# Embeddings cache
+embeddings_cache/
+*.embeddings
+
+# Resume analysis cache
+resume_cache/
+analysis_cache/
+
+# Matching engine cache
+matching_cache/
+similarity_cache/
+
+# Scheduling cache
+scheduling_cache/
+availability_cache/
+
+# API rate limiting
+rate_limit_cache/
+
+# Session storage
+sessions/
+session_store/
+
+# Redis dumps
+dump.rdb
+
+# PostgreSQL
+*.sql
+pgdata/
+
+# Elasticsearch
+elasticsearch_data/
+
+# MongoDB
+mongo_data/
+
+# InfluxDB
+influxdb_data/
+
+# Prometheus
+prometheus_data/
+
+# Grafana
+grafana_data/
+
+# Jaeger
+jaeger_data/
+
+# Zipkin
+zipkin_data/
+
+# Local SSL certificates
+ssl/
+certs/
+*.crt
+*.key
+*.pem
+
+# Local development databases
+local_db/
+dev_db/
+test_db/
+
+# Backup databases
+*.dump
+*.backup
+*.sql.gz
+
+# Log aggregation
+logs/
+*.log
+*.log.*
+
+# Performance profiling
+profiles/
+*.prof
+*.trace
+
+# Memory dumps
+*.dmp
+*.hprof
+
+# Core dumps
+core.*
+
+# Temporary Python files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# AI Platform specific ignores
+ai_cache/
+model_cache/
+training_logs/
+experiment_logs/
+wandb/
+mlruns/
+artifacts/
+
+# Resume processing
+resume_uploads/
+processed_resumes/
+resume_analysis/
+ats_scores/
+
+# Job matching
+job_embeddings/
+candidate_embeddings/
+matching_scores/
+similarity_matrices/
+
+# Interview scheduling
+calendar_sync/
+meeting_links/
+interview_recordings/
+scheduling_logs/
+
+# User data
+user_profiles/
+candidate_profiles/
+employer_profiles/
+application_data/
+
+# Analytics and reporting
+analytics_data/
+reports/
+dashboards/
+metrics/
+kpis/
+
+# Integration data
+third_party_data/
+api_responses/
+webhook_data/
+sync_logs/
+
+# Security and compliance
+audit_logs/
+security_logs/
+compliance_data/
+gdpr_data/
+ccpa_data/
+
+# Performance monitoring
+performance_logs/
+slow_queries/
+error_tracking/
+crash_reports/
+
+# Backup and recovery
+backups/
+snapshots/
+recovery_data/
+
+# Development and testing
+test_data/
+mock_data/
+fixtures/
+seeds/
+migrations/
+schema_changes/
+
+# Production deployment
+deployment_logs/
+deployment_artifacts/
+release_notes/
+changelog/
+
+# Documentation
+api_docs/
+user_guides/
+technical_docs/
+architecture_docs/
+
+# Configuration management
+config_backups/
+environment_configs/
+feature_flags/
+experiments/
+
+# Data processing
+etl_logs/
+data_pipelines/
+batch_jobs/
+streaming_data/
+
+# Machine learning
+model_training/
+hyperparameter_tuning/
+feature_engineering/
+data_preprocessing/
+
+# AI services
+llm_cache/
+embedding_cache/
+vector_search/
+semantic_search/
+
+# Real-time features
+websocket_logs/
+real_time_data/
+live_updates/
+push_notifications/
+
+# Mobile app
+mobile_builds/
+ios_builds/
+android_builds/
+app_store_data/
+
+# Web app
+web_builds/
+static_assets/
+cdn_cache/
+browser_cache/
+
+# API management
+api_gateway_logs/
+rate_limiting/
+throttling/
+circuit_breakers/
+
+# Database management
+db_migrations/
+db_backups/
+db_logs/
+query_logs/
+
+# Cache management
+redis_cache/
+memcached/
+cache_warming/
+cache_invalidation/
+
+# Search and indexing
+search_indexes/
+elasticsearch_logs/
+search_analytics/
+query_logs/
+
+# File storage
+file_uploads/
+media_files/
+static_files/
+cdn_files/
+
+# Email and notifications
+email_templates/
+notification_logs/
+delivery_reports/
+bounce_logs/
+
+# Payment processing
+payment_logs/
+transaction_data/
+billing_data/
+invoice_data/
+
+# User authentication
+auth_logs/
+session_data/
+token_cache/
+oauth_data/
+
+# Content management
+content_updates/
+cms_logs/
+publishing_logs/
+content_analytics/
+
+# Social features
+social_logs/
+interaction_data/
+engagement_metrics/
+social_analytics/
+
+# Gamification
+achievement_data/
+leaderboards/
+points_system/
+badge_data/
+
+# Localization
+translation_cache/
+locale_data/
+language_packs/
+regional_settings/
+
+# Accessibility
+accessibility_logs/
+screen_reader_data/
+keyboard_navigation/
+voice_commands/
+
+# Performance optimization
+optimization_logs/
+performance_metrics/
+bundle_analysis/
+load_testing/
+
+# Security scanning
+vulnerability_scans/
+security_reports/
+penetration_tests/
+compliance_checks/
+
+# Disaster recovery
+disaster_recovery/
+failover_logs/
+backup_verification/
+recovery_testing/
+
+# Business intelligence
+bi_reports/
+data_warehouse/
+etl_processes/
+reporting_logs/
+
+# Customer support
+support_tickets/
+chat_logs/
+help_desk/
+knowledge_base/
+
+# Marketing and sales
+marketing_data/
+campaign_logs/
+lead_data/
+conversion_tracking/
+
+# Human resources
+hr_data/
+employee_data/
+payroll_data/
+benefits_data/
+
+# Legal and compliance
+legal_documents/
+compliance_reports/
+audit_trails/
+regulatory_data/
+
+# Quality assurance
+qa_logs/
+test_results/
+bug_reports/
+quality_metrics/
+
+# DevOps and infrastructure
+infrastructure_logs/
+deployment_logs/
+monitoring_data/
+alerting_data/
+
+# Cost optimization
+cost_analysis/
+resource_usage/
+billing_optimization/
+cost_reports/
+
+# Innovation and research
+research_data/
+experiment_results/
+innovation_logs/
+patent_data/
+
+# Partnership and integration
+partnership_data/
+integration_logs/
+api_usage/
+third_party_logs/
+
+# Customer success
+customer_data/
+success_metrics/
+retention_data/
+satisfaction_scores/
+
+# Product management
+product_logs/
+feature_requests/
+roadmap_data/
+release_planning/
+
+# Engineering excellence
+code_quality/
+technical_debt/
+refactoring_logs/
+architecture_decisions/
+
+# Team collaboration
+collaboration_logs/
+meeting_notes/
+project_data/
+team_metrics/
+
+# Learning and development
+training_data/
+skill_assessments/
+learning_paths/
+certification_data/
+
+# Diversity and inclusion
+diversity_metrics/
+inclusion_data/
+bias_detection/
+fairness_reports/
+
+# Sustainability
+sustainability_data/
+carbon_footprint/
+energy_usage/
+green_metrics/
+
+# Future-proofing
+future_planning/
+technology_roadmap/
+innovation_pipeline/
+strategic_data/
